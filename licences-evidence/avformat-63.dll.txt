@@ -1,0 +1,193 @@
+== dll ==
+avformat-63.dll
+== nm runtime symbols (pthread/gcc/mingw/crt) ==
+000000018008a7d0 r .rdata$.refptr._CRT_MT
+000000018008a850 r .rdata$.refptr.__mingw_app_type
+000000018008a7d0 R .refptr._CRT_MT
+000000018008a850 R .refptr.__mingw_app_type
+0000000180001010 T _CRT_INIT
+000000018006e030 D _CRT_MT
+0000000180099010 D ___crt_xc_end__
+0000000180099000 D ___crt_xc_start__
+0000000180099028 D ___crt_xi_end__
+0000000180099010 D ___crt_xi_start__
+0000000180099028 D ___crt_xl_start__
+0000000180099048 D ___crt_xp_end__
+0000000180099048 D ___crt_xp_start__
+0000000180099048 D ___crt_xt_end__
+0000000180099048 D ___crt_xt_start__
+000000018005f630 T ___w64_mingwthr_add_key_dtor
+000000018005f6a0 T ___w64_mingwthr_remove_key_dtor
+000000018006c890 T __acrt_iob_func
+0000000180001360 T __gcc_deregister_frame
+0000000180001350 T __gcc_register_frame
+000000018006e0d0 D __imp___acrt_iob_func
+0000000180097e84 I __lib64_libmsvcrt_def_a_iname
+000000018005f9d0 T __mingw_GetSectionCount
+000000018005f950 T __mingw_GetSectionForAddress
+000000018005f730 T __mingw_TLScallback
+0000000180092070 B __mingw_app_type
+000000018005fb60 T __mingw_enum_import_library_names
+000000018006bef0 T __mingw_hexdig_init_D2A
+0000000180092068 B __mingw_initltsdrot_force
+0000000180092064 B __mingw_initltsdyn_force
+0000000180092060 B __mingw_initltssuo_force
+000000018006e000 D __mingw_module_is_dll
+0000000180065f60 T __mingw_pformat
+0000000180060090 t __mingw_sformat
+0000000180063e70 T __mingw_strtof
+0000000180063f10 T __mingw_strtold
+000000018005fd90 T __mingw_vfprintf
+0000000180063d80 T __mingw_vfscanf
+0000000180063e10 T __mingw_vsnprintf
+0000000180063dc0 T __mingw_vsscanf
+00000001800920c0 b __mingwthr_cs
+00000001800920a8 b __mingwthr_cs_init
+000000018005f5c0 t __mingwthr_run_key_dtors.part.0
+000000018006c8b0 t __wcrtomb_cp
+0000000180095014 I _head_lib64_libmsvcrt_def_a
+000000018006c940 T wcrtomb
+== strings runtime markers ==
+	__imp___acrt_iob_func
+ __mingw_vsnprintf
+ __mingw_vsscanf
+!__mingw_vsnprintf
+!__mingw_vsscanf
+"__mingwthr_run_key_dtors
+&__mingw_vsscanf
+'__mingw_get_msvcrt_handle
+(__mingw_vfprintf
+)__mingw_module_is_dll
+)__mingw_vfscanf
+)__mingw_vsscanf
+*__mingw_sformat
+./mingw-w64-crt/crt
+./mingw-w64-crt/crt/CRT_fp10.c
+./mingw-w64-crt/crt/cinitexe.c
+./mingw-w64-crt/crt/crtdll.c
+./mingw-w64-crt/crt/dllentry.c
+./mingw-w64-crt/crt/dllmain.c
+./mingw-w64-crt/crt/gccmain.c
+./mingw-w64-crt/crt/mingw_helpers.c
+./mingw-w64-crt/crt/natstart.c
+./mingw-w64-crt/crt/pesect.c
+./mingw-w64-crt/crt/pseudo-reloc-list.c
+./mingw-w64-crt/crt/pseudo-reloc.c
+./mingw-w64-crt/crt/tlsmcrt.c
+./mingw-w64-crt/crt/tlssup.c
+./mingw-w64-crt/crt/tlsthrd.c
+./mingw-w64-crt/gdtoa
+./mingw-w64-crt/gdtoa/dmisc.c
+./mingw-w64-crt/gdtoa/gdtoa.c
+./mingw-w64-crt/gdtoa/gethex.c
+./mingw-w64-crt/gdtoa/gmisc.c
+./mingw-w64-crt/gdtoa/hd_init.c
+./mingw-w64-crt/gdtoa/hexnan.c
+./mingw-w64-crt/gdtoa/misc.c
+./mingw-w64-crt/gdtoa/smisc.c
+./mingw-w64-crt/gdtoa/strtodg.c
+./mingw-w64-crt/gdtoa/strtof.c
+./mingw-w64-crt/gdtoa/strtopx.c
+./mingw-w64-crt/gdtoa/sum.c
+./mingw-w64-crt/include
+./mingw-w64-crt/math
+./mingw-w64-crt/math/hypot.c
+./mingw-w64-crt/misc
+./mingw-w64-crt/misc/mbrtowc.c
+./mingw-w64-crt/misc/onexit_table.c
+./mingw-w64-crt/misc/strnlen.c
+./mingw-w64-crt/misc/strtoimax.c
+./mingw-w64-crt/misc/strtoumax.c
+./mingw-w64-crt/misc/wcrtomb.c
+./mingw-w64-crt/misc/wcsnlen.c
+./mingw-w64-crt/secapi
+./mingw-w64-crt/secapi/_gmtime64_s.c
+./mingw-w64-crt/stdio
+./mingw-w64-crt/stdio/../gdtoa
+./mingw-w64-crt/stdio/acrt_iob_func.c
+./mingw-w64-crt/stdio/mingw_lock.c
+./mingw-w64-crt/stdio/mingw_pformat.c
+./mingw-w64-crt/stdio/mingw_vfprintf.c
+./mingw-w64-crt/stdio/mingw_vfscanf.c
+./mingw-w64-crt/stdio/mingw_vsnprintf.c
+.rdata$.refptr.__mingw_app_type
+.refptr.__mingw_app_type
+/__mingw_vsnprintf
+/usr/lib/gcc/x86_64-w64-mingw32/12-win32/include
+/usr/share/mingw-w64/include
+/usr/share/mingw-w64/include/sys
+/usr/x86_64-w64-mingw32/include
+/usr/x86_64-w64-mingw32/include/psdk_inc
+0123456789ABCDEF0123456789abcdef--prefix=/out --target-os=mingw32 --arch=x86_64 --cross-prefix=x86_64-w64-mingw32- --pkg-config=pkg-config --enable-cross-compile --enable-shared --disable-static --disable-programs --disable-doc --disable-autodetect --disable-network --disable-avdevice --disable-everything --disable-gpl --disable-version3 --disable-nonfree --enable-w32threads --extra-cflags=-O2 --extra-ldflags=-static-libgcc --extra-ldsoflags=-static-libgcc --enable-protocol=file --enable-demuxer='matroska,mov' --enable-parser=flac --enable-decoder='pcm_*,flac' --enable-filter='asrc_abuffer,vsrc_buffer,asink_abuffer,vsink_buffer,scale,format,aformat,aresample,silencedetect,astats,ebur128,blackdetect,freezedetect'
+0wcrtomb
+GCC: (GNU) 12 20220819
+GCC: (GNU) 12-win32
+G__mingw_pformat
+___crt_xc_end__
+___crt_xc_start__
+___crt_xi_end__
+___crt_xi_start__
+___crt_xl_start__
+___crt_xp_end__
+___crt_xp_start__
+___crt_xt_end__
+___crt_xt_start__
+___w64_mingwthr_add_key_dtor
+___w64_mingwthr_remove_key_dtor
+__acrt_iob_func
+__imp___acrt_iob_func
+__lib64_libmsvcrt_def_a_iname
+__mingw_GetSectionCount
+__mingw_GetSectionForAddress
+__mingw_TLScallback
+__mingw_app_type
+__mingw_dbl_type_t
+__mingw_enum_import_library_names
+__mingw_hexdig_init_D2A
+__mingw_initltsdrot_force
+__mingw_initltsdyn_force
+__mingw_initltssuo_force
+__mingw_ldbl_type_t
+__mingw_module_is_dll
+__mingw_pformat
+__mingw_sformat
+__mingw_strtof
+__mingw_strtold
+__mingw_vfprintf
+__mingw_vfscanf
+__mingw_vsnprintf
+__mingw_vsscanf
+__mingwthr_cs
+__mingwthr_cs_init
+__mingwthr_key
+__mingwthr_key_t
+__mingwthr_run_key_dtors.part.0
+__wcrtomb_cp
+_f__acrt_iob_func
+_head_lib64_libmsvcrt_def_a
+_mingw_stat64.h
+acrt_iob_func.
+acrt_iob_func.c
+corecrt.h
+corecrt_startup.h
+crtdll.c
+crtstat
+cygming-crtbeg
+cygming-crtend
+mingw_helpers.
+mingw_helpers.c
+mingw_lock.c
+mingw_pformat.
+mingw_pformat.c
+mingw_pformat.h
+mingw_vfprintf
+mingw_vfprintf.c
+mingw_vfscanf.
+mingw_vfscanf.c
+mingw_vsnprint
+mingw_vsnprintf.c
+msvcrt.dll
+msvcrt.h
+tlsmcrt.c
+wcrtomb
+wcrtomb.c

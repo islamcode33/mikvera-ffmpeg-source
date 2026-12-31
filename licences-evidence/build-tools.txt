@@ -1,0 +1,14 @@
+== gcc version ==
+x86_64-w64-mingw32-gcc (GCC) 12-win32
+Copyright (C) 2022 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+== libgcc ==
+/usr/lib/gcc/x86_64-w64-mingw32/12-win32/libgcc.a
+== packages ==
+binutils-mingw-w64-x86-64	2.40-2+10.4
+gcc-mingw-w64-x86-64	12.2.0-14+25.2
+libc6-dev:amd64	2.36-9+deb12u15
+mingw-w64-common	10.0.0-3
+mingw-w64-x86-64-dev	10.0.0-3

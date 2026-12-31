@@ -1,0 +1,183 @@
+== dll ==
+avcodec-63.dll
+== nm runtime symbols (pthread/gcc/mingw/crt) ==
+00000001800669e0 r .rdata$.refptr._CRT_MT
+0000000180066a40 r .rdata$.refptr.__mingw_app_type
+00000001800669e0 R .refptr._CRT_MT
+0000000180066a40 R .refptr.__mingw_app_type
+0000000180001010 T _CRT_INIT
+0000000180043030 D _CRT_MT
+0000000180072010 D ___crt_xc_end__
+0000000180072000 D ___crt_xc_start__
+0000000180072028 D ___crt_xi_end__
+0000000180072010 D ___crt_xi_start__
+0000000180072028 D ___crt_xl_start__
+0000000180072048 D ___crt_xp_end__
+0000000180072048 D ___crt_xp_start__
+0000000180072048 D ___crt_xt_end__
+0000000180072048 D ___crt_xt_start__
+000000018003a9f0 T ___w64_mingwthr_add_key_dtor
+000000018003aa60 T ___w64_mingwthr_remove_key_dtor
+000000018003fef0 T __acrt_iob_func
+0000000180001360 T __gcc_deregister_frame
+0000000180001350 T __gcc_register_frame
+0000000180043070 D __imp___acrt_iob_func
+0000000180070e68 I __lib64_libmsvcrt_def_a_iname
+000000018003ad90 T __mingw_GetSectionCount
+000000018003ad10 T __mingw_GetSectionForAddress
+000000018003aaf0 T __mingw_TLScallback
+000000018006c060 B __mingw_app_type
+000000018003af20 T __mingw_enum_import_library_names
+000000018006c058 B __mingw_initltsdrot_force
+000000018006c054 B __mingw_initltsdyn_force
+000000018006c050 B __mingw_initltssuo_force
+0000000180043000 D __mingw_module_is_dll
+000000018003cbc0 T __mingw_pformat
+000000018003b060 T __mingw_vsnprintf
+000000018006c0a0 b __mingwthr_cs
+000000018006c088 b __mingwthr_cs_init
+000000018003a980 t __mingwthr_run_key_dtors.part.0
+000000018003ff10 t __wcrtomb_cp
+000000018006f014 I _head_lib64_libmsvcrt_def_a
+0000000180041b93 T ff_pthread_free
+0000000180041b9b T ff_pthread_init
+000000018003ffa0 T wcrtomb
+== strings runtime markers ==
+	__imp___acrt_iob_func
+ pthread_cond_broadcast
+ pthread_cond_signal
+ pthread_cond_wait
+ pthread_create
+ pthread_join
+ pthread_mutex_lock
+ pthread_mutex_unlock
+"__mingwthr_run_key_dtors
+$pthread_cond_t
+$pthread_mutex_t
+'pthread_cond_destroy
+'pthread_cond_init
+'pthread_mutex_destroy
+'pthread_mutex_lock
+)__mingw_module_is_dll
+--prefix=/out --target-os=mingw32 --arch=x86_64 --cross-prefix=x86_64-w64-mingw32- --pkg-config=pkg-config --enable-cross-compile --enable-shared --disable-static --disable-programs --disable-doc --disable-autodetect --disable-network --disable-avdevice --disable-everything --disable-gpl --disable-version3 --disable-nonfree --enable-w32threads --extra-cflags=-O2 --extra-ldflags=-static-libgcc --extra-ldsoflags=-static-libgcc --enable-protocol=file --enable-demuxer='matroska,mov' --enable-parser=flac --enable-decoder='pcm_*,flac' --enable-filter='asrc_abuffer,vsrc_buffer,asink_abuffer,vsink_buffer,scale,format,aformat,aresample,silencedetect,astats,ebur128,blackdetect,freezedetect'
+./mingw-w64-crt/crt
+./mingw-w64-crt/crt/CRT_fp10.c
+./mingw-w64-crt/crt/cinitexe.c
+./mingw-w64-crt/crt/crtdll.c
+./mingw-w64-crt/crt/dllentry.c
+./mingw-w64-crt/crt/dllmain.c
+./mingw-w64-crt/crt/gccmain.c
+./mingw-w64-crt/crt/mingw_helpers.c
+./mingw-w64-crt/crt/natstart.c
+./mingw-w64-crt/crt/pesect.c
+./mingw-w64-crt/crt/pseudo-reloc-list.c
+./mingw-w64-crt/crt/pseudo-reloc.c
+./mingw-w64-crt/crt/tlsmcrt.c
+./mingw-w64-crt/crt/tlssup.c
+./mingw-w64-crt/crt/tlsthrd.c
+./mingw-w64-crt/gdtoa
+./mingw-w64-crt/gdtoa/dmisc.c
+./mingw-w64-crt/gdtoa/gdtoa.c
+./mingw-w64-crt/gdtoa/gmisc.c
+./mingw-w64-crt/gdtoa/misc.c
+./mingw-w64-crt/include
+./mingw-w64-crt/misc
+./mingw-w64-crt/misc/mbrtowc.c
+./mingw-w64-crt/misc/onexit_table.c
+./mingw-w64-crt/misc/strnlen.c
+./mingw-w64-crt/misc/wcrtomb.c
+./mingw-w64-crt/misc/wcsnlen.c
+./mingw-w64-crt/stdio
+./mingw-w64-crt/stdio/../gdtoa
+./mingw-w64-crt/stdio/acrt_iob_func.c
+./mingw-w64-crt/stdio/mingw_pformat.c
+./mingw-w64-crt/stdio/mingw_vsnprintf.c
+.ff_pthread_free
+.ff_pthread_init
+.rdata$.refptr.__mingw_app_type
+.refptr.__mingw_app_type
+/usr/lib/gcc/x86_64-w64-mingw32/12-win32/include
+/usr/share/mingw-w64/include
+/usr/x86_64-w64-mingw32/include
+/usr/x86_64-w64-mingw32/include/psdk_inc
+0wcrtomb
+3ff_pthread_free
+8w32pthread_t
+=pthread_mutex_lock
+=pthread_mutex_unlock
+GCC: (GNU) 12 20220819
+GCC: (GNU) 12-win32
+G__mingw_pformat
+Kpthread_mutex_init
+___crt_xc_end__
+___crt_xc_start__
+___crt_xi_end__
+___crt_xi_start__
+___crt_xl_start__
+___crt_xp_end__
+___crt_xp_start__
+___crt_xt_end__
+___crt_xt_start__
+___w64_mingwthr_add_key_dtor
+___w64_mingwthr_remove_key_dtor
+__acrt_iob_func
+__imp___acrt_iob_func
+__lib64_libmsvcrt_def_a_iname
+__mingw_GetSectionCount
+__mingw_GetSectionForAddress
+__mingw_TLScallback
+__mingw_app_type
+__mingw_dbl_type_t
+__mingw_enum_import_library_names
+__mingw_initltsdrot_force
+__mingw_initltsdyn_force
+__mingw_initltssuo_force
+__mingw_ldbl_type_t
+__mingw_module_is_dll
+__mingw_pformat
+__mingw_vsnprintf
+__mingwthr_cs
+__mingwthr_cs_init
+__mingwthr_key
+__mingwthr_key_t
+__mingwthr_run_key_dtors.part.0
+__wcrtomb_cp
+_f__acrt_iob_func
+_head_lib64_libmsvcrt_def_a
+acrt_iob_func.
+acrt_iob_func.c
+corecrt.h
+corecrt_startup.h
+crtdll.c
+cygming-crtbeg
+cygming-crtend
+ff_pthread_free
+ff_pthread_init
+libavcodec/pthread.c
+libavcodec/pthread_frame.c
+libavcodec/pthread_slice.c
+mingw_helpers.
+mingw_helpers.c
+mingw_pformat.
+mingw_pformat.c
+mingw_pformat.h
+mingw_vsnprint
+mingw_vsnprintf.c
+msvcrt.dll
+pthread.c
+pthread_cond_broadcast
+pthread_cond_t
+pthread_cond_wait
+pthread_frame.
+pthread_frame.c
+pthread_init_cnt
+pthread_internal.h
+pthread_mutex_t
+pthread_mutex_unlock
+pthread_slice.
+pthread_slice.c
+pthread_t
+tlsmcrt.c
+w32pthreads.h
+wcrtomb
+wcrtomb.c

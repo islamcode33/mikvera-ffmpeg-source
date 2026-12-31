@@ -1,0 +1,142 @@
+== dll ==
+swscale-10.dll
+== nm runtime symbols (pthread/gcc/mingw/crt) ==
+0000000180110940 r .rdata$.refptr._CRT_MT
+00000001801109a0 r .rdata$.refptr.__mingw_app_type
+0000000180110940 R .refptr._CRT_MT
+00000001801109a0 R .refptr.__mingw_app_type
+0000000180001010 T _CRT_INIT
+00000001800f2030 D _CRT_MT
+0000000180167010 D ___crt_xc_end__
+0000000180167000 D ___crt_xc_start__
+0000000180167028 D ___crt_xi_end__
+0000000180167010 D ___crt_xi_start__
+0000000180167028 D ___crt_xl_start__
+0000000180167048 D ___crt_xp_end__
+0000000180167048 D ___crt_xp_start__
+0000000180167048 D ___crt_xt_end__
+0000000180167048 D ___crt_xt_start__
+00000001800e1470 T ___w64_mingwthr_add_key_dtor
+00000001800e14e0 T ___w64_mingwthr_remove_key_dtor
+00000001800e3990 T __acrt_iob_func
+0000000180001360 T __gcc_deregister_frame
+0000000180001350 T __gcc_register_frame
+00000001800f2060 D __imp___acrt_iob_func
+0000000180165f70 I __lib64_libmsvcrt_def_a_iname
+00000001800e1810 T __mingw_GetSectionCount
+00000001800e1790 T __mingw_GetSectionForAddress
+00000001800e1570 T __mingw_TLScallback
+00000001801631b0 B __mingw_app_type
+00000001800e19a0 T __mingw_enum_import_library_names
+00000001801631a8 B __mingw_initltsdrot_force
+00000001801631a4 B __mingw_initltsdyn_force
+00000001801631a0 B __mingw_initltssuo_force
+00000001800f2000 D __mingw_module_is_dll
+00000001800e3c20 T __mingw_raise_matherr
+00000001800e3c60 T __mingw_setusermatherr
+0000000180163200 b __mingwthr_cs
+00000001801631e8 b __mingwthr_cs_init
+00000001800e1400 t __mingwthr_run_key_dtors.part.0
+0000000180165014 I _head_lib64_libmsvcrt_def_a
+00000001800e7d44 t pthread_once
+== strings runtime markers ==
+	__imp___acrt_iob_func
+"__mingwthr_run_key_dtors
+)__mingw_module_is_dll
+--prefix=/out --target-os=mingw32 --arch=x86_64 --cross-prefix=x86_64-w64-mingw32- --pkg-config=pkg-config --enable-cross-compile --enable-shared --disable-static --disable-programs --disable-doc --disable-autodetect --disable-network --disable-avdevice --disable-everything --disable-gpl --disable-version3 --disable-nonfree --enable-w32threads --extra-cflags=-O2 --extra-ldflags=-static-libgcc --extra-ldsoflags=-static-libgcc --enable-protocol=file --enable-demuxer='matroska,mov' --enable-parser=flac --enable-decoder='pcm_*,flac' --enable-filter='asrc_abuffer,vsrc_buffer,asink_abuffer,vsink_buffer,scale,format,aformat,aresample,silencedetect,astats,ebur128,blackdetect,freezedetect'
+./mingw-w64-crt/crt
+./mingw-w64-crt/crt/CRT_fp10.c
+./mingw-w64-crt/crt/cinitexe.c
+./mingw-w64-crt/crt/crtdll.c
+./mingw-w64-crt/crt/dllentry.c
+./mingw-w64-crt/crt/dllmain.c
+./mingw-w64-crt/crt/gccmain.c
+./mingw-w64-crt/crt/mingw_helpers.c
+./mingw-w64-crt/crt/natstart.c
+./mingw-w64-crt/crt/pesect.c
+./mingw-w64-crt/crt/pseudo-reloc-list.c
+./mingw-w64-crt/crt/pseudo-reloc.c
+./mingw-w64-crt/crt/tlsmcrt.c
+./mingw-w64-crt/crt/tlssup.c
+./mingw-w64-crt/crt/tlsthrd.c
+./mingw-w64-crt/crt/usermatherr.c
+./mingw-w64-crt/include
+./mingw-w64-crt/math
+./mingw-w64-crt/math/fmax.c
+./mingw-w64-crt/math/fmaxf.c
+./mingw-w64-crt/math/fmin.c
+./mingw-w64-crt/math/fminf.c
+./mingw-w64-crt/math/lround.c
+./mingw-w64-crt/math/powi.c
+./mingw-w64-crt/math/round.c
+./mingw-w64-crt/math/x86
+./mingw-w64-crt/math/x86/atan2f.c
+./mingw-w64-crt/math/x86/cos.c
+./mingw-w64-crt/math/x86/cosf.c
+./mingw-w64-crt/math/x86/cossin.c
+./mingw-w64-crt/math/x86/exp.c
+./mingw-w64-crt/math/x86/ldexp.c
+./mingw-w64-crt/math/x86/pow.c
+./mingw-w64-crt/math/x86/sin.c
+./mingw-w64-crt/math/x86/sinf.c
+./mingw-w64-crt/misc
+./mingw-w64-crt/misc/onexit_table.c
+./mingw-w64-crt/stdio
+./mingw-w64-crt/stdio/acrt_iob_func.c
+.rdata$.refptr.__mingw_app_type
+.refptr.__mingw_app_type
+/usr/lib/gcc/x86_64-w64-mingw32/12-win32/include
+/usr/share/mingw-w64/include
+/usr/x86_64-w64-mingw32/include
+/usr/x86_64-w64-mingw32/include/psdk_inc
+GCC: (GNU) 12 20220819
+GCC: (GNU) 12-win32
+___crt_xc_end__
+___crt_xc_start__
+___crt_xi_end__
+___crt_xi_start__
+___crt_xl_start__
+___crt_xp_end__
+___crt_xp_start__
+___crt_xt_end__
+___crt_xt_start__
+___w64_mingwthr_add_key_dtor
+___w64_mingwthr_remove_key_dtor
+__acrt_iob_func
+__imp___acrt_iob_func
+__lib64_libmsvcrt_def_a_iname
+__mingw_GetSectionCount
+__mingw_GetSectionForAddress
+__mingw_TLScallback
+__mingw_app_type
+__mingw_dbl_type_t
+__mingw_enum_import_library_names
+__mingw_flt_type_t
+__mingw_initltsdrot_force
+__mingw_initltsdyn_force
+__mingw_initltssuo_force
+__mingw_module_is_dll
+__mingw_raise_matherr
+__mingw_setusermatherr
+__mingwthr_cs
+__mingwthr_cs_init
+__mingwthr_key
+__mingwthr_key_t
+__mingwthr_run_key_dtors.part.0
+_f__acrt_iob_func
+_head_lib64_libmsvcrt_def_a
+acrt_iob_func.
+acrt_iob_func.c
+corecrt.h
+corecrt_startup.h
+crtdll.c
+cygming-crtbeg
+cygming-crtend
+mingw_helpers.
+mingw_helpers.c
+msvcrt.dll
+pthread_once
+pthread_once_t
+spthread_once
+tlsmcrt.c
+w32pthreads.h
